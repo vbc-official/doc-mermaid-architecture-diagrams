@@ -1,0 +1,17 @@
+{
+  "name": "doc-mermaid-architecture-diagrams",
+  "displayName": "Creating Clean Mermaid Flowcharts, Sequence, and ER Diagrams (Vẽ sơ đồ Mermaid Flowchart, Sequence và ER sạch đẹp)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-mermaid-architecture-diagrams",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Creating Clean Mermaid Flowcharts, Sequence, and ER Diagrams | Vẽ sơ đồ Mermaid Flowchart, Sequence và ER sạch đẹp - Thiết kế sơ đồ Mermaid dễ đọc gồm flowchart, sequence",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-mermaid-architecture-diagrams (Vẽ sơ đồ Mermaid Flowchart, Sequence và ER sạch đẹp) to my current task",
+    "Validate inputs and checklist for doc-mermaid-architecture-diagrams"
+  ]
+}
